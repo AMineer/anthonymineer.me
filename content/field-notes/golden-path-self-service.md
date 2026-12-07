@@ -2,7 +2,7 @@
 title: "From a Form to a Running Database on a Talos Lab"
 date: 2026-12-07
 tags: [platform-engineering, backstage, crossplane, argocd, kubernetes, gitops, homelab]
-draft: true
+draft: false
 ---
 
 ## Start here
